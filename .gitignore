@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# OCR runtime data
+output/
+input/uploads/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store

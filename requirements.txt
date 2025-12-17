@@ -1,0 +1,8 @@
+opencv-python
+numpy
+rapidocr-onnxruntime
+pdf2image
+pillow
+fastapi
+uvicorn
+python-multipart

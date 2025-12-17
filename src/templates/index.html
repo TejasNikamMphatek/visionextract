@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VisionExtract</title>
+
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>VisionExtract OCR</h2>
+
+<input type="file" id="fileInput">
+<button onclick="extract()">Extract</button>
+
+<div class="container">
+  <div class="left">
+    <img id="preview">
+    <iframe id="pdfPreview"></iframe>
+  </div>
+
+  <div class="right">
+    <h3>Extracted Text</h3>
+    <pre id="result"></pre>
+  </div>
+</div>
+
+
+<script src="/static/script.js"></script>
+</body>
+</html>
